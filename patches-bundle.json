@@ -1,6 +1,7 @@
 {
   "created_at": "2026-11-29T12:00:00",
-  "download_url": "https://raw.githubusercontent.com/robfly158-debug/Spotify-patch-for-morphe/main/patches-1.2.0-9.2.2.mpp",
+  "description": "Custom Spotify patches (mix of Pablo + Spicetify). Targets \~9.2.2.",
+  "download_url": "https://github.com/robfly158-debug/Spotify-patch-for-morphe/releases/download/v1.2.0/patches-1.2.0-9.2.2.mpp",
   "signature_download_url": "",
   "version": "1.2.0-9.2.2"
 }
